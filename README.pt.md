@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-export-ctl-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-export-ctl-check-hero-en-light.webp" width="100%" alt="dsh-export-ctl-check: a coluna esquerda traz o nome do plugin, duas linhas de valor e a nota de que 8 regras fecham o ciclo do registo e nenhuma lista de controlo é mantida; à direita está o marcador de um item — oito células, uma por regra, cada uma com o seu id, o campo que lê e o valor observado (controlled vazio → acerto; licenseNo com a condição não cumprida → ignorada; licenseAt preenchida → passa; endUse/endUser preenchidos → passa; destination preenchida → passa; licenseNo sem duplicados → passa; category civil-military com valores por configurar → ignorada; itemName limpo → passa), com o único achado warn de EC-001 e as duas omissões EC-002 e EC-007 por baixo">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-hero-en-light.webp" width="100%" alt="dsh-export-ctl-check: a coluna esquerda traz o nome do plugin, duas linhas de valor e a nota de que 8 regras fecham o ciclo do registo e nenhuma lista de controlo é mantida; à direita está o marcador de um item — oito células, uma por regra, cada uma com o seu id, o campo que lê e o valor observado (controlled vazio → acerto; licenseNo com a condição não cumprida → ignorada; licenseAt preenchida → passa; endUse/endUser preenchidos → passa; destination preenchida → passa; licenseNo sem duplicados → passa; category civil-military com valores por configurar → ignorada; itemName limpo → passa), com o único achado warn de EC-001 e as duas omissões EC-002 e EC-007 por baixo">
 </picture>
 
 # dsh-export-ctl-check
@@ -43,11 +43,11 @@ dsh plugin --profile <name> add dsh-export-ctl-check
 Ele lista apenas as diferenças que podem ser apontadas dentro do material e, para cada uma, informa a linha, a coluna, o que falta e o que preencher; não decide se um item está sujeito a controle, se precisa de licença nem se uma exportação cumpre a norma. Basta entregar o material no chat: a instalação é um único comando e os achados são para ler diretamente. 33 testes (`npx vitest run`) cobrem os pares de fixtures das 8 regras, e `samples/quickstart` executa uma verificação real offline.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-export-ctl-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-export-ctl-check-flow-v5-light.svg" width="100%" alt="dsh-export-ctl-check, estrutura: à esquerda duas entradas — o registo (JSON/YAML: quatro campos de cabeçalho opcionais, rows[], 13 colunas canónicas com alias, requireAnyOf) e o pacote de regras (8 regras, 6 tipos de verificação, validado ao carregar) — mais o limite que não cruza (não mantém lista de controlo); ao centro oito portas numa escada, as três primeiras formam a cadeia condicional controlled → licenseNo → licenseAt e cada porta sai por uma única saída; à direita as duas saídas e um relatório — issues[] (um warn: controlled vazio na linha 1, com expected, fix e o locator linha/coluna) e skipped[] (EC-002 e EC-007 com o seu motivo) — que dão error 0 / warn 1 / info 0, issues 1, markdown e reportJson">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-flow-v5-light.svg" width="100%" alt="dsh-export-ctl-check, estrutura: à esquerda duas entradas — o registo (JSON/YAML: quatro campos de cabeçalho opcionais, rows[], 13 colunas canónicas com alias, requireAnyOf) e o pacote de regras (8 regras, 6 tipos de verificação, validado ao carregar) — mais o limite que não cruza (não mantém lista de controlo); ao centro oito portas numa escada, as três primeiras formam a cadeia condicional controlled → licenseNo → licenseAt e cada porta sai por uma única saída; à direita as duas saídas e um relatório — issues[] (um warn: controlled vazio na linha 1, com expected, fix e o locator linha/coluna) e skipped[] (EC-002 e EC-007 com o seu motivo) — que dão error 0 / warn 1 / info 0, issues 1, markdown e reportJson">
 </picture>
 
-![dsh-export-ctl-check: execução real de terminal](docs/assets/dsh-export-ctl-check-demo.gif)
+![dsh-export-ctl-check: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-demo.gif)
 
 *Repetição animada de uma execução real registrada neste repositório.*
 

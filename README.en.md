@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-export-ctl-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-export-ctl-check-hero-en-light.webp" width="100%" alt="dsh-export-ctl-check: the left column carries the plugin name, two value lines and the note that 8 rules close the register loop and no control list is held; the right side is one item's scoreboard — eight cells, one per rule, each with the rule id, the field it reads and the value it observed (controlled empty → hit; licenseNo condition not met → skipped; licenseAt filled → pass; endUse/endUser filled → pass; destination filled → pass; licenseNo unique → pass; category civil-military with values unconfigured → skipped; itemName clean → pass), followed by the single EC-001 warn finding and the two skips EC-002 and EC-007">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-hero-en-light.webp" width="100%" alt="dsh-export-ctl-check: the left column carries the plugin name, two value lines and the note that 8 rules close the register loop and no control list is held; the right side is one item's scoreboard — eight cells, one per rule, each with the rule id, the field it reads and the value it observed (controlled empty → hit; licenseNo condition not met → skipped; licenseAt filled → pass; endUse/endUser filled → pass; destination filled → pass; licenseNo unique → pass; category civil-military with values unconfigured → skipped; itemName clean → pass), followed by the single EC-001 warn finding and the two skips EC-002 and EC-007">
 </picture>
 
 # dsh-export-ctl-check
@@ -45,8 +45,8 @@ dsh plugin --profile <name> add dsh-export-ctl-check
 It lists only differences that can be pointed to inside the material, and gives the row, the column, what is missing and what to fill in. It does not decide whether an item is controlled, whether a licence is required, or whether an export complies. Hand it the material in chat — installation is one command, and the findings are meant to be read directly. 33 tests (`npx vitest run`) cover paired fixtures for the 8 rules, and `samples/quickstart` runs one real check offline.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-export-ctl-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-export-ctl-check-flow-v5-light.svg" width="100%" alt="dsh-export-ctl-check structure: two inputs on the left — the register (JSON/YAML: four optional header scalars, rows[], 13 canonical column aliases, requireAnyOf) and the rule pack (8 rules, 6 check kinds, validated at load for document / number / clause / excerpt / kind / source) — plus the boundary the pack will not cross (no control list held); in the middle eight gates are stacked in one ladder, the first three forming the conditional chain controlled → licenseNo → licenseAt, each gate leaving through exactly one exit, with the quickstart state in the right column; on the right the two exits and one report — issues[] (one warn: controlled empty on row 1, with expected, fix and the locator row/column) and skipped[] (EC-002, EC-007 with their reasons) — resolving into error 0 / warn 1 / info 0, issues 1, markdown and reportJson">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-flow-v5-light.svg" width="100%" alt="dsh-export-ctl-check structure: two inputs on the left — the register (JSON/YAML: four optional header scalars, rows[], 13 canonical column aliases, requireAnyOf) and the rule pack (8 rules, 6 check kinds, validated at load for document / number / clause / excerpt / kind / source) — plus the boundary the pack will not cross (no control list held); in the middle eight gates are stacked in one ladder, the first three forming the conditional chain controlled → licenseNo → licenseAt, each gate leaving through exactly one exit, with the quickstart state in the right column; on the right the two exits and one report — issues[] (one warn: controlled empty on row 1, with expected, fix and the locator row/column) and skipped[] (EC-002, EC-007 with their reasons) — resolving into error 0 / warn 1 / info 0, issues 1, markdown and reportJson">
 </picture>
 
 ## Three-step setup
@@ -115,7 +115,7 @@ It lists only differences that can be pointed to inside the material, and gives 
 
 ### Examples
 
-![dsh-export-ctl-check: real terminal run](docs/assets/dsh-export-ctl-check-demo.gif)
+![dsh-export-ctl-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 

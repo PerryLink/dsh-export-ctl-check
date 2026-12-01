@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-export-ctl-check-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-export-ctl-check-hero-zh-light.webp" width="100%" alt="dsh-export-ctl-check 配图：左列是插件名、两行价值句与「8 条规则核台账闭环；不持有管制清单」；右侧是一条物项的记分台——8 个格子各标规则号、它读的栏目和本次观察值（controlled 为空→命中；licenseNo 未触发条件→跳过；licenseAt 已填→通过；endUse/endUser 已填→通过；destination 已填→通过；licenseNo 无重复→通过；category 军民两用、取值未配置→跳过；itemName 无占位符→通过），下方是 EC-001 的一条 warn 发现、EC-002 与 EC-007 两条跳过及真实原因">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-hero-zh-light.webp" width="100%" alt="dsh-export-ctl-check 配图：左列是插件名、两行价值句与「8 条规则核台账闭环；不持有管制清单」；右侧是一条物项的记分台——8 个格子各标规则号、它读的栏目和本次观察值（controlled 为空→命中；licenseNo 未触发条件→跳过；licenseAt 已填→通过；endUse/endUser 已填→通过；destination 已填→通过；licenseNo 无重复→通过；category 军民两用、取值未配置→跳过；itemName 无占位符→通过），下方是 EC-001 的一条 warn 发现、EC-002 与 EC-007 两条跳过及真实原因">
 </picture>
 
 # dsh-export-ctl-check
@@ -40,7 +40,7 @@ dsh plugin --profile <name> add dsh-export-ctl-check
 
 ## 它是什么
 
-![dsh-export-ctl-check 真实终端运行](docs/assets/dsh-export-ctl-check-demo.gif)
+![dsh-export-ctl-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 
@@ -49,8 +49,8 @@ dsh plugin --profile <name> add dsh-export-ctl-check
 它只列出材料内部可以逐条指认的差异，并逐条给出「哪一行、哪一栏、差什么、补什么」；不判定物项是否受控、是否需要许可，也不判定某项出口是否合规。在对话里把材料交给它即可，安装只需一条命令，核对结果直接读。33 个测试（`npx vitest run`）覆盖 8 条规则的成对夹具，`samples/quickstart` 可以离线跑通一次真实核对。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-export-ctl-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-export-ctl-check-flow-v5-light.svg" width="100%" alt="dsh-export-ctl-check 结构图：左边两份输入——台账（JSON/YAML：4 个可选表头栏、rows[] 每行一条物项、13 个规范栏目与别名归一、requireAnyOf 至少要认得一个已知栏名）与规则包（8 条规则、6 种 check kind、加载期校验 document / number / clause / excerpt / kind / source），下面标出不越界的边界（不持有管制清单）；中间 8 道闸排成一条阶梯，前三道是条件链 controlled → licenseNo → licenseAt，每道闸只从一个出口离开，右列是 samples/quickstart 的实测状态；右侧是两条出口与一份报告——issues[]（1 条 warn：第 1 行 controlled 为空，附 expected、fix 与 locator row/column）与 skipped[]（EC-002、EC-007 各附原因），汇成 error 0 / warn 1 / info 0、issues 1、markdown 与 reportJson">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-flow-v5-light.svg" width="100%" alt="dsh-export-ctl-check 结构图：左边两份输入——台账（JSON/YAML：4 个可选表头栏、rows[] 每行一条物项、13 个规范栏目与别名归一、requireAnyOf 至少要认得一个已知栏名）与规则包（8 条规则、6 种 check kind、加载期校验 document / number / clause / excerpt / kind / source），下面标出不越界的边界（不持有管制清单）；中间 8 道闸排成一条阶梯，前三道是条件链 controlled → licenseNo → licenseAt，每道闸只从一个出口离开，右列是 samples/quickstart 的实测状态；右侧是两条出口与一份报告——issues[]（1 条 warn：第 1 行 controlled 为空，附 expected、fix 与 locator row/column）与 skipped[]（EC-002、EC-007 各附原因），汇成 error 0 / warn 1 / info 0、issues 1、markdown 与 reportJson">
 </picture>
 
 ## 三步上手
