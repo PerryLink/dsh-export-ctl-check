@@ -7,13 +7,13 @@
 
 # dsh-export-ctl-check
 
-Current version `0.2.16`.
+Current version `0.2.17`.
 
 **Check an export-control item register line by line — which row, which column, what is missing. Differences only, no verdict.**
 
 An offline checker for customs-compliance and export-control teams: it reads one item register (an exporter header plus one row per item) and checks that register's own completeness and closure against a versioned rule pack. No network, no model call, no change to the original material.
 
-Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 

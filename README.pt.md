@@ -11,7 +11,9 @@
 
 Um verificador offline para equipes de conformidade aduaneira e controle de exportações: lê um registro de itens (cabeçalho do exportador mais uma linha por item) e confere a completude e o fechamento desse próprio registro com um pacote de regras versionado. Sem rede, sem chamada ao modelo e sem alterar o material original.
 
-Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+Última verificação: DeepSeek Harness.
+
+Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Instalação](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
