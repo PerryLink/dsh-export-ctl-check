@@ -79,7 +79,6 @@ async function readMaterial(file: string | undefined, material: string | undefin
 export function apply(ctx: Context, config: ConfigShape): () => void {
   return ctx.tools.register(
     defineTool({
-      deferLoading: true,
       name: TOOL_NAME,
       description:
         '出口管制物项核对（按管制清单、最终用途与许可证核对台账齐备，仅提示差异，不作出定性结论）本工具只列出材料与所引条款之间的字面差异，供人工复核，不作出任何定性结论。' +
