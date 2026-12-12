@@ -11,7 +11,7 @@
 
 Un verificador sin conexión para equipos de cumplimiento aduanero y control de exportaciones: lee un registro de artículos (cabecera del exportador más una fila por artículo) y comprueba la completitud y el cierre de ese propio registro con un paquete de reglas versionado. Sin red, sin llamadas al modelo y sin modificar el material original.
 
-Última verificación: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
 
 [Instalación](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
