@@ -1,6 +1,6 @@
 {
   "name": "dsh-export-ctl-check",
-  "version": "0.2.21",
+  "version": "0.2.22",
   "description": "出口管制物项核对（按管制清单、最终用途与许可证核对台账齐备，仅提示差异，不作出定性结论）",
   "type": "module",
   "main": "lib/index.mjs",
@@ -28,7 +28,8 @@
     "SECURITY.md",
     "docs/assets/quickstart.png",
     "samples",
-    "TROUBLESHOOTING.md"
+    "TROUBLESHOOTING.md",
+    "docs/assets/dsh-export-ctl-check-tool-card-2026-12-13.png"
   ],
   "scripts": {
     "check": "pnpm run typecheck && pnpm test && pnpm run check:citations && pnpm run check:readmes && pnpm run verify:self-contained && pnpm run check:lockfile",

@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.2.22] - 2026-12-13
+
+### Changed
+
+- Docs: the five-language README hero is now a **real tool-result-card screenshot** instead of an illustrative banner — `docs/assets/dsh-export-ctl-check-tool-card-2026-12-13.png`, captured with Playwright from the live DeepSeek Harness `dsh-v0.3.0-rc.1` Web UI rendering a fixture session whose tool result is this plugin's genuine `export_ctl_check` output (1 warn, 2 skipped). `capture.json` and `screenshots.json` record the capture as `real: true` together with the session fixture, generation command, selectors and assertions. The old generated hero banner and demo images stay in `docs/assets/` for external deep links. No code/API change.
+
+
 ## [0.2.21] - 2026-12-13
 
 ### Changed

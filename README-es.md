@@ -1,9 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-hero-en-light.webp" width="100%" alt="dsh-export-ctl-check: la columna izquierda lleva el nombre del plugin, dos líneas de valor y la nota de que 8 reglas cierran el bucle del registro y no se mantiene ninguna lista de control; a la derecha está el marcador de un artículo — ocho celdas, una por regla, cada una con su id, el campo que lee y el valor observado (controlled vacío → acierto; licenseNo con la condición sin cumplir → omitida; licenseAt rellena → pasa; endUse/endUser rellenos → pasa; destination rellena → pasa; licenseNo sin duplicados → pasa; category civil-military con valores sin configurar → omitida; itemName limpio → pasa), con el único hallazgo warn de EC-001 y las dos omisiones EC-002 y EC-007 debajo">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-tool-card-2026-12-13.png" width="100%" alt="Tarjeta real del resultado de la herramienta dsh-export-ctl-check: la llamada export_ctl_check desplegada en la Web UI de DeepSeek Harness, con sus argumentos de entrada y el informe de salida">
 </picture>
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): render de la Web UI del resultado de <code>export_ctl_check</code> —la ruta del registro como entrada y el informe Markdown real de la herramienta como salida—. La sesión es un fixture construido con la salida real de la herramienta y cargado por el host, no un mockup.</sub>
 
 # dsh-export-ctl-check
 

@@ -1,13 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-hero-zh-light.webp" width="100%" alt="dsh-export-ctl-check 配图：左列是插件名、两行价值句与「8 条规则核台账闭环；不持有管制清单」；右侧是一条物项的记分台——8 个格子各标规则号、它读的栏目和本次观察值（controlled 为空→命中；licenseNo 未触发条件→跳过；licenseAt 已填→通过；endUse/endUser 已填→通过；destination 已填→通过；licenseNo 无重复→通过；category 军民两用、取值未配置→跳过；itemName 无占位符→通过），下方是 EC-001 的一条 warn 发现、EC-002 与 EC-007 两条跳过及真实原因">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-tool-card-2026-12-13.png" width="100%" alt="dsh-export-ctl-check 真实工具结果卡片：DeepSeek Harness Web UI 中 export_ctl_check 工具调用展开后的输入参数与输出核对报告">
 </picture>
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>export_ctl_check</code> 工具结果的真实渲染——输入为台账文件路径，输出为工具真实返回的 Markdown 核对报告。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-export-ctl-check
 
-当前版本 `0.2.21`。
+当前版本 `0.2.22`。
 
 **把一份出口管制物项台账逐行核到「哪一行、哪一栏、差什么」——只列差异，不下结论。**
 

@@ -1,13 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-hero-en-light.webp" width="100%" alt="dsh-export-ctl-check: the left column carries the plugin name, two value lines and the note that 8 rules close the register loop and no control list is held; the right side is one item's scoreboard — eight cells, one per rule, each with the rule id, the field it reads and the value it observed (controlled empty → hit; licenseNo condition not met → skipped; licenseAt filled → pass; endUse/endUser filled → pass; destination filled → pass; licenseNo unique → pass; category civil-military with values unconfigured → skipped; itemName clean → pass), followed by the single EC-001 warn finding and the two skips EC-002 and EC-007">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-tool-card-2026-12-13.png" width="100%" alt="dsh-export-ctl-check real tool-result card: the export_ctl_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and output report">
 </picture>
+
+<sub>Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the Web UI rendering of the <code>export_ctl_check</code> tool result — the register file path as input and the tool's genuine Markdown report as output. The session is a fixture built from the real tool output and loaded by the host, not a mockup.</sub>
 
 # dsh-export-ctl-check
 
-Current version `0.2.21`.
+Current version `0.2.22`.
 
 **Check an export-control item register line by line — which row, which column, what is missing. Differences only, no verdict.**
 

@@ -1,9 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-hero-en-light.webp" width="100%" alt="dsh-export-ctl-check: बाईं ओर प्लगइन का नाम, दो मूल्य-पंक्तियाँ और यह टिप्पणी है कि 8 नियम रजिस्टर का चक्र पूरा करते हैं और कोई नियंत्रण-सूची नहीं रखी जाती; दाईं ओर एक वस्तु का स्कोरबोर्ड है — आठ खाने, हर नियम के लिए एक, जिसमें नियम का id, वह कॉलम जिसे वह पढ़ता है और देखा गया मान है (controlled खाली → हिट; licenseNo की शर्त पूरी नहीं → छोड़ा; licenseAt भरा → उत्तीर्ण; endUse/endUser भरे → उत्तीर्ण; destination भरा → उत्तीर्ण; licenseNo बिना दोहराव → उत्तीर्ण; category civil-military, मान कॉन्फ़िगर नहीं → छोड़ा; itemName साफ़ → उत्तीर्ण), और नीचे EC-001 की एक warn प्राप्ति तथा EC-002 व EC-007 के दो छोड़े गए नियम उनके कारण के साथ">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-tool-card-2026-12-13.png" width="100%" alt="dsh-export-ctl-check का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में export_ctl_check कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और आउटपुट रिपोर्ट के साथ">
 </picture>
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): Web UI में <code>export_ctl_check</code> टूल-परिणाम का वास्तविक रेंडर — इनपुट में रजिस्टर फ़ाइल पथ और आउटपुट में टूल की वास्तविक Markdown रिपोर्ट। सत्र वास्तविक टूल आउटपुट से बना fixture है जिसे होस्ट ने पढ़कर रेंडर किया, कोई मॉकअप नहीं।</sub>
 
 # dsh-export-ctl-check
 

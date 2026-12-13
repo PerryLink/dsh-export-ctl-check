@@ -12,5 +12,39 @@
     "alt": "Animated dsh-export-ctl-check terminal session",
     "caption": "Illustrative mockup: The same run, assembled line by line.",
     "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-export-ctl-check-tool-card-2026-12-13.png",
+    "kind": "tool-result-card",
+    "alt": "dsh-export-ctl-check real tool-result card: the export_ctl_check call expanded in the DeepSeek Harness Web UI",
+    "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the export_ctl_check tool result from a fixture session built with the tool's real output (1 warn, 2 skipped). Not a mockup.",
+    "real": true,
+    "illustrative": false,
+    "dsh_version": "dsh-v0.3.0-rc.1",
+    "captured_at": "2026-12-13T12:05:00Z",
+    "viewport": "1440x900",
+    "session_id": "toolview-export-ctl-20261213",
+    "session_fixture_sha256": "ea0c24c503d2dc8513180aa6e2eccf4547eadfa7d651a48ef31f4b0b668ac95e",
+    "session_spec": "recorded under realCaptures[0].session_spec in capture.json",
+    "tool": "export_ctl_check",
+    "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node capture-real.mjs <token-url-file> toolview-export-ctl-20261213 export_ctl_check docs/assets/dsh-export-ctl-check-tool-card-2026-12-13.png capture-facts.json",
+    "pipeline_doc": "00-live/fleet-2026-12-13/assets/toolview-capture/README.md",
+    "selectors": {
+      "tool_card": "[data-tool=\"export_ctl_check\"]",
+      "card_state_ok": "[data-tool=\"export_ctl_check\"][data-state=\"ok\"]",
+      "expand_turn_process": "button[data-turn-process]",
+      "expand_tool_group": "button[data-process-activity=\"tools\"]",
+      "expand_card": "[data-tool=\"export_ctl_check\"] [data-disclosure-row]"
+    },
+    "assertions": [
+      "locator([data-tool=\"export_ctl_check\"]) count == 1",
+      "card data-state == \"ok\"",
+      "card innerText contains \"export_ctl_check\"",
+      "card innerText contains \"# dsh-export-ctl-check 检查结果\"",
+      "card output contains \"统计：错误 0 · 提示 1 · 参考 0\"",
+      "card output contains \"### warn（1 条）\""
+    ],
+    "image_sha256": "f75007d419accb6505750c7666702c5f3e11ba889050f97c8d2bfd6ad0e48e13",
+    "image_bytes": 102692
   }
 ]
