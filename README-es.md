@@ -47,9 +47,9 @@ Solo enumera las diferencias que pueden señalarse dentro del material y, para c
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-flow-v5-light.svg" width="100%" alt="dsh-export-ctl-check, estructura: a la izquierda dos entradas — el registro (JSON/YAML: cuatro campos de cabecera opcionales, rows[], 13 columnas canónicas con alias, requireAnyOf) y el paquete de reglas (8 reglas, 6 tipos de comprobación, validado al cargar) — más el límite que no cruza (no mantiene lista de control); en el centro ocho puertas en una escalera, las tres primeras forman la cadena condicional controlled → licenseNo → licenseAt y cada puerta sale por una sola salida; a la derecha las dos salidas y un informe — issues[] (un warn: controlled vacío en la fila 1, con expected, fix y el locator fila/columna) y skipped[] (EC-002 y EC-007 con su motivo) — que dan error 0 / warn 1 / info 0, issues 1, markdown y reportJson">
 </picture>
 
-![dsh-export-ctl-check: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-demo.gif)
+![dsh-export-ctl-check: mockup ilustrativo (salida real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-demo.gif)
 
-*Repetición animada de una ejecución real registrada en este repositorio.*
+*Mockup ilustrativo: fotogramas animados renderizados a partir de la salida real del comando en este repositorio (no es una captura de pantalla).*
 
 ## Instalación en tres pasos
 

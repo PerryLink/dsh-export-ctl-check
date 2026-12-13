@@ -47,9 +47,9 @@ dsh plugin --profile <name> add dsh-export-ctl-check
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-flow-v5-light.svg" width="100%" alt="dsh-export-ctl-check संरचना: बाईं ओर दो इनपुट — रजिस्टर (JSON/YAML: चार वैकल्पिक हेडर फ़ील्ड, rows[], 13 मानक कॉलम और उनके alias, requireAnyOf) और नियम-पैक (8 नियम, 6 प्रकार की जाँच, लोड के समय सत्यापित) — तथा वह सीमा जिसे यह पार नहीं करता (कोई नियंत्रण-सूची नहीं); बीच में आठ द्वार एक सीढ़ी में, पहले तीन शर्त-श्रृंखला controlled → licenseNo → licenseAt बनाते हैं और हर द्वार केवल एक निकास से बाहर जाता है; दाईं ओर दो निकास और एक रिपोर्ट — issues[] (एक warn: पंक्ति 1 में controlled खाली, expected, fix और locator के साथ) और skipped[] (EC-002, EC-007 अपने कारण के साथ) — जो error 0 / warn 1 / info 0, issues 1, markdown और reportJson में मिलते हैं">
 </picture>
 
-![dsh-export-ctl-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-demo.gif)
+![dsh-export-ctl-check का इलस्ट्रेटिव टर्मिनल-आउटपुट रेंडर](https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-demo.gif)
 
-*इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
+*इलस्ट्रेटिव मॉकअप: इस रिपॉज़िटरी में असली कमांड आउटपुट से रेंडर किए गए एनिमेटेड फ़्रेम (स्क्रीनशॉट नहीं)।*
 
 ## तीन चरणों में शुरुआत
 

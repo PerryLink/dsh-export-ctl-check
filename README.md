@@ -7,7 +7,7 @@
 
 # dsh-export-ctl-check
 
-当前版本 `0.2.20`。
+当前版本 `0.2.21`。
 
 **把一份出口管制物项台账逐行核到「哪一行、哪一栏、差什么」——只列差异，不下结论。**
 
@@ -40,9 +40,9 @@ dsh plugin --profile <name> add dsh-export-ctl-check
 
 ## 它是什么
 
-![dsh-export-ctl-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-demo.gif)
+![dsh-export-ctl-check 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 `dsh-export-ctl-check` 读取一份出口管制物项台账——出口经营者表头加每条物项一行——核对的是这份台账自身的齐备与闭环，而不是对物项本身作出判断：每条物项是否在「是否受控」栏写明是否受控、标为受控的物项是否填写了出口许可证号、填了许可证号的是否写明了发证日期、最终用途或最终用户是否至少填写了一项、最终目的地是否填写、许可证号是否在同一份台账内重复、管制类别是否取用本机构自己的取值、物项名称栏是否残留【】、XXX、待填、TBD、示例之类未替换的占位符。
 

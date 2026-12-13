@@ -7,7 +7,7 @@
 
 # dsh-export-ctl-check
 
-Current version `0.2.20`.
+Current version `0.2.21`.
 
 **Check an export-control item register line by line — which row, which column, what is missing. Differences only, no verdict.**
 
@@ -115,9 +115,9 @@ It lists only differences that can be pointed to inside the material, and gives 
 
 ### Examples
 
-![dsh-export-ctl-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-demo.gif)
+![dsh-export-ctl-check: illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-export-ctl-check/main/docs/assets/dsh-export-ctl-check-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 This is the plugin's real output on its own `EC-001` fixture, not an illustration.
 
