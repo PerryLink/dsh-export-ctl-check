@@ -158,6 +158,8 @@ Esta é a saída real do plugin sobre o próprio fixture `EC-001`, não uma ilus
 | Uma linha não tem destino final. | `EC-005` a relata, porque todo item precisa trazer destino. Confere que a coluna esteja preenchida, não que o destino seja permitido: se um país ou região está embargado ou restrito lê-se nas listas publicadas pela autoridade competente, e este plugin não contém lista de países alguma. |
 | A coluna do nome do item ainda diz um valor de exemplo entre colchetes ou `XXX`. É defeito ou nome real? | `EC-008` relata a linha quando o nome contém um dos termos que a regra procura: marcadores entre colchetes, `XXX`, `xxx`, `TBD`, `todo` ou uma marca de «preencher». Essa lista de termos segue o seu próprio modelo e pode ser ajustada. A regra procura esses termos apenas nessa coluna: nunca julga se o nome é factualmente correto. |
 
+- **Os relatórios trazem avisos de leitura** — a saída da ferramenta inclui também um campo `warnings` (na vista e em `reportJson`) com avisos não fatais ao ler o material (colunas desconhecidas, datas/horas ilegíveis, campos em falta, etc.); é um vetor vazio quando não há avisos.
+
 ## Configuração
 
 Todos os parâmetros ajustáveis vivem no esquema Schemastery de `src/config.ts`, portanto mudam pelo `cordis.yml` sem tocar no código; os limites por regra ficam no pacote de regras em `rules/`.
@@ -308,7 +310,7 @@ O plugin registra uma ferramenta e não ocupa a superfície de outros plugins:
 
 | Superfície | Estado |
 |---|---|
-| Harness | Faixa de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificado para aceitar tanto `0.2.0-rc.2` quanto `0.2.1-rc.2`. `engines.dsh` é declarado como `>=0.2.1-0 <0.3.0` e o host o aplica desde 0.2.1 |
+| Harness | Faixa de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificado para aceitar tanto `0.2.0-rc.2` quanto `0.2.1-rc.2`. `engines.dsh` é declarado como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` e o host o aplica desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sem código nativo, sem rede, sem chamada ao modelo) |
 | Modo de ferramenta | Funciona em `native` e `ptc`; para um diretório inteiro use `ptc` e pague o custo de esquema uma única vez |

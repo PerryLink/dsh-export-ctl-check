@@ -158,6 +158,8 @@ Esta es la salida real del plugin sobre su propio fixture `EC-001`, no una ilust
 | Una fila no tiene destino final. | `EC-005` la informa, porque todo artículo debe llevar destino. Comprueba que la columna esté completa, no que el destino esté permitido: si un país o región está embargado o restringido se lee en las listas que publica la autoridad competente, y este plugin no contiene ninguna lista de países. |
 | La columna del nombre del artículo todavía dice un valor de ejemplo entre corchetes o `XXX`. ¿Es un defecto o un nombre real? | `EC-008` informa de la fila cuando el nombre contiene uno de los términos que la regla busca: marcadores entre corchetes, `XXX`, `xxx`, `TBD`, `todo` o una marca de «rellenar». Esa lista de términos sigue su propia plantilla y puede ajustarse. La regla busca esos términos solo en esa columna: nunca juzga si el nombre es fácticamente correcto. |
 
+- **Los informes incluyen avisos de lectura** — la salida de la herramienta también trae un campo `warnings` (en la vista y en `reportJson`) con avisos no fatales al leer el material (columnas desconocidas, fechas y horas ilegibles, campos ausentes, etc.); es un arreglo vacío si no hay ninguno.
+
 ## Configuración
 
 Todos los parámetros ajustables viven en el esquema Schemastery de `src/config.ts`, por lo que se cambian desde `cordis.yml` sin tocar el código; los umbrales por regla están en el paquete de reglas bajo `rules/`.
@@ -308,7 +310,7 @@ El plugin registra una herramienta y no ocupa la superficie de otros plugins:
 
 | Superficie | Estado |
 |---|---|
-| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificado para aceptar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. `engines.dsh` se declara como `>=0.2.1-0 <0.3.0` y el host lo aplica desde 0.2.1 |
+| Harness | Rango de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificado para aceptar tanto `0.2.0-rc.2` como `0.2.1-rc.2`. `engines.dsh` se declara como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` y el host lo aplica desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sin código nativo, sin red, sin llamada al modelo) |
 | Modo de herramienta | Funciona en `native` y `ptc`; para un directorio completo use `ptc` y pague el coste de esquema una sola vez |
