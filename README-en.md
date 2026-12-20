@@ -8,7 +8,7 @@
 
 # dsh-export-ctl-check
 
-Current version `0.2.24`.
+Current version `0.2.25`.
 
 **Check an export-control item register line by line — which row, which column, what is missing. Differences only, no verdict.**
 
