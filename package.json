@@ -1,7 +1,7 @@
 {
   "name": "dsh-export-ctl-check",
   "version": "0.2.26",
-  "description": "出口管制物项核对（按管制清单、最终用途与许可证核对台账齐备，仅提示差异，不作出定性结论）",
+  "description": "出口管制物项台账核对插件：按受控声明、出口许可证号、发证日期、最终用途与目的地核对台账闭环并定位差异。",
   "type": "module",
   "main": "lib/index.mjs",
   "types": "lib/index.d.mts",
@@ -26,6 +26,7 @@
     "rules",
     "CHANGELOG.md",
     "SECURITY.md",
+    "docs/*.md",
     "docs/assets/quickstart.png",
     "samples",
     "TROUBLESHOOTING.md",
