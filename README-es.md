@@ -5,7 +5,7 @@
 [中文](README.md) | [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.3.0-rc.4 <0.4.0-0` · Node `>=24.9.0 <25` · Complemento local de solo lectura sin conexión
+DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · Complemento local de solo lectura sin conexión
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -101,7 +101,7 @@ Consulte [docs/configuration.md](docs/configuration.md) para opciones por regla 
 
 ## Compatibilidad
 
-- **DeepSeek Harness**: `>=0.3.0-rc.4 <0.4.0-0`
+- **DeepSeek Harness**: `>=0.4.0-alpha.1 <0.5.0-0`
 - **Node.js**: `>=24.9.0 <25` (ESM puro)
 - **Base de referencia**: *Ley de Control de Exportaciones de la República Popular China* (vigente desde el 1 de diciembre de 2020)
 
