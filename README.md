@@ -5,7 +5,7 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -59,6 +59,11 @@ node samples/quickstart/run.mjs
 请用 export_ctl_check 核对 samples/quickstart/input/EC-001-unsafe.json 这份出口管制物项台账。
 ```
 
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
+
 ## 核心能力
 
 - **8 条台账闭环规则（`EC-001`–`EC-008`）**：构成 `controlled → licenseNo → licenseAt` 条件核验链，并核对最终用途/最终用户、最终目的地、许可证号唯一性、机构管制类别口径（`EC-007`）与物项名称占位符残留。
@@ -108,7 +113,7 @@ node samples/quickstart/run.mjs
 
 ## 兼容性
 
-- **DeepSeek Harness**：`>=0.4.0-alpha.1 <0.5.0-0`
+- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`（纯 ESM 模块）
 - **参考依据**：《中华人民共和国出口管制法》（2020 年 12 月 1 日起施行）
 
