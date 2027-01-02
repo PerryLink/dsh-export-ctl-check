@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Export control check",
-    "description": "Check an export-control item register line by line — which row, which column, what is missing. Differences only, no verdict."
+    "description": "Check an export-control item register line by line — which row, which column, what is missing. Differences only, no verdict.",
+    "detail": "docs/MARKET-en.md"
   }
 }
